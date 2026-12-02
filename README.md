@@ -1,4 +1,4 @@
-# cc-customization-expert-universal v2.3.24-universal
+# cc-customization-expert-universal v2.3.25-universal
 
 系统日志查询使用一级 `systemLog` Domain：`cloudcc get systemLog <projectPath> <info|error> [encodedBodyJson|@file]` 直连 devconsole-svc，只读、仅限当前组织、最近 7 天，横向版失败关闭。详见 `cloudcc doc platform/systemLog devguide`。
 
