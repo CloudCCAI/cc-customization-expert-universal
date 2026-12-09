@@ -1,12 +1,15 @@
 ---
 name: cc-customization-expert-universal
-version: 2.3.31-universal
+version: 2.3.32-universal
 description: "CloudCC CRM/PaaS 实施与开发的 Go 离线技能。Universal package: auto probes configured MetadataService read-only, otherwise uses UIAPI."
 ---
 
-# CloudCC CRM 实施专家技能 Universal v2.3.31-universal
+# CloudCC CRM 实施专家技能 Universal v2.3.32-universal
 
-当前技能版本：`2.3.31-universal`。分发名：`cc-customization-expert-universal`。
+当前技能版本：`2.3.32-universal`。分发名：`cc-customization-expert-universal`。
+
+- 字段持久化保留调用方提交的 `APINAME`，MetadataService `1.2.35+` 对所有字段类型统一使用
+  `Locale.ROOT` 将服务端自有的 `SCHEMEFIELD_NAME` 转为小写；调用方不得直接提交该派生值。
 
 - Pagecomponent 支持完整本地闭环：根目录 `<name>.vue` 优先，缺失时兼容历史
   `plugins/<name>/<name>.vue`；`cloudcc init/doctor pagecomponent-build` 管理不覆盖已有文件的锁定 Vue 2
