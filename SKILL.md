@@ -1,12 +1,16 @@
 ---
 name: cc-customization-expert-universal
-version: 2.3.37-universal
+version: 2.3.38-universal
 description: "CloudCC CRM/PaaS 实施与开发的 Go 离线技能。Universal package: auto probes configured MetadataService read-only, otherwise uses UIAPI."
 ---
 
-# CloudCC CRM 实施专家技能 Universal v2.3.37-universal
+# CloudCC CRM 实施专家技能 Universal v2.3.38-universal
 
-当前技能版本：`2.3.37-universal`。分发名：`cc-customization-expert-universal`。
+当前技能版本：`2.3.38-universal`。分发名：`cc-customization-expert-universal`。
+
+- Classes 高代码指南以生产环境 `cloudcc.jar` / `cceg.jar` 为编译基线，修正 `CCService` 查询、动态消息、
+  邮件和视图的 13 处参数差异，并补齐 `UserInfo`、`SendEmail`、`CCObject`、`ServiceResult` 与
+  `cqlQuerySafe` 的实际可用合同。项目模板使用签名一致的 `ccopenapi-0.1.4.jar`。
 
 - `masterDetailAdd` 一级 Domain 通过 MetadataService `1.2.38+` 提供候选发现、创建、更新、删除、全量排序、
   写后语义回读与补偿回滚。直接 UIAPI 和 Horizontal 通道失败关闭。
