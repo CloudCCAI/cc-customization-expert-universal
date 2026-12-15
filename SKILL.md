@@ -1,12 +1,15 @@
 ---
 name: cc-customization-expert-universal
-version: 2.3.35-universal
+version: 2.3.37-universal
 description: "CloudCC CRM/PaaS 实施与开发的 Go 离线技能。Universal package: auto probes configured MetadataService read-only, otherwise uses UIAPI."
 ---
 
-# CloudCC CRM 实施专家技能 Universal v2.3.35-universal
+# CloudCC CRM 实施专家技能 Universal v2.3.37-universal
 
-当前技能版本：`2.3.35-universal`。分发名：`cc-customization-expert-universal`。
+当前技能版本：`2.3.37-universal`。分发名：`cc-customization-expert-universal`。
+
+- `masterDetailAdd` 一级 Domain 通过 MetadataService `1.2.38+` 提供候选发现、创建、更新、删除、全量排序、
+  写后语义回读与补偿回滚。直接 UIAPI 和 Horizontal 通道失败关闭。
 
 - 自定义类拉取把本地 ID 作为可恢复提示，失效时按区分大小写的名称/API 名重新精确解析，并严格复核
   所有详情回包的 ID 与身份。损坏的本地 `config.json` 失败关闭；SOURCE 与配置先成对暂存，任一提交失败会恢复旧文件，新
