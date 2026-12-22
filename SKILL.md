@@ -1,12 +1,12 @@
 ---
 name: cc-customization-expert-universal
-version: 2.3.44-universal
+version: 2.3.45-universal
 description: "CloudCC CRM/PaaS 实施与开发的 Go 离线技能。Universal package: auto probes configured MetadataService read-only, otherwise uses UIAPI."
 ---
 
-# CloudCC CRM 实施专家技能 Universal v2.3.44-universal
+# CloudCC CRM 实施专家技能 Universal v2.3.45-universal
 
-当前技能版本：`2.3.44-universal`。分发名：`cc-customization-expert-universal`。
+当前技能版本：`2.3.45-universal`。分发名：`cc-customization-expert-universal`。
 
 - AI 编写自定义类、触发器或定时类前必须先运行
   `cloudcc capabilities highcode [projectPath] [keyword] --resource classes|triggers|timer`。该命令从经过完整性校验的
